@@ -2,8 +2,8 @@
 
 **Capstone Project – Web Development (HTML5 & CSS3)**
 **Theme:** Travel Agency Website
-**Author:** Sourav
-**Roll Number:** 2601730345
+**Author:** Kabir
+**Roll Number:** 2601730351
 
 ## Description
 A fully responsive, static travel agency site built with only HTML5 and CSS3 (no JavaScript, no frameworks).
@@ -44,7 +44,7 @@ Semantic landmarks, skip link, alt text on every image, labels on every form fie
 
 ## Project structure
 ```
-capstone-sourav-lab5/
+capstone-kabir-lab5/
 ├── index.html
 ├── style.css
 ├── README.md
